@@ -1,5 +1,6 @@
 .gradle
 .kotlin
+local.properties
 build/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
@@ -38,3 +39,5 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Data ###
+data/

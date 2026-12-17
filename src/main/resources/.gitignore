@@ -1,0 +1,3 @@
+# このフォルダの中身(GoEmotions の加工済みデータ)は、すべてコミットしない。この .gitignore だけを残す
+*
+!.gitignore
