@@ -11,7 +11,7 @@ import com.wsr.knist.network.optimizer.adam.AdamW
 import kotlinx.coroutines.runBlocking
 import kotlin.random.Random
 
-private val DATASET = GoEmotionsDatasets.Polarity
+private val DATASET = GoEmotionsDatasets.Sentiment
 
 enum class Model {
     Dan,

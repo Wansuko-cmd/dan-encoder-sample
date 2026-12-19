@@ -27,9 +27,9 @@ sealed interface GoEmotionsDatasets {
         }
     }
 
-    data object Polarity : GoEmotionsDatasets {
-        override val dir = "goemo-pol2"
-        override val numClasses = 2
+    data object Sentiment : GoEmotionsDatasets {
+        override val dir = "goemo-sen4"
+        override val numClasses = 4
     }
 
     data object Ekman : GoEmotionsDatasets {
