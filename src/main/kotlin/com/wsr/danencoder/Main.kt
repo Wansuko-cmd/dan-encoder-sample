@@ -27,7 +27,7 @@ private const val SEED = 0
 private val RANDOM = Random(seed = SEED)
 
 private const val EPOCHS = 10
-private const val BATCH_SIZE = 32
+private const val BATCH_SIZE = 16
 private const val LEARNING_RATE = 0.001f
 
 fun main() = runBlocking {
